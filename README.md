@@ -13,8 +13,7 @@
 pip install aishield-pro
 ```
 
-## ⚡ Quick Start (Includes 5 Free Trial Requests)
-```python
+## ⚡ Quick Start (Includes 5 Free Requests + 7-Day Full Free Trial on Subscription)
 from aishield_pro import AIShield
 
 # Initialize with your monthly subscription key (or leave empty for 5 free trial calls)
@@ -33,5 +32,5 @@ print(result)
 ```
 
 ## 💳 Monthly Subscription ($19/month)
-* **International (Payoneer / Card):** Email `gatehexon.cyber271@gmail.com` for an instant payment link.
+* • International (Card / Apple Pay / Google Pay): https://buy.polar.sh/polar_cl_AqMqU0JGm6RBttJAHrfjGs1nc0BezooI4jFbd2UJ0K0
 * **Bangladesh (bKash Personal):** Send **1,500 BDT** to `01783889036` and email the screenshot to receive your monthly activation key.
