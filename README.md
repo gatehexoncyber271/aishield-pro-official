@@ -32,6 +32,6 @@ result = shield.protect_and_run(
 print(result)
 ```
 
-## 💳 Monthly Subscription ($15/month)
+## 💳 Monthly Subscription ($19/month)
 * **International (Payoneer / Card):** Email `gatehexon.cyber271@gmail.com` for an instant payment link.
 * **Bangladesh (bKash Personal):** Send **1,500 BDT** to `01783889036` and email the screenshot to receive your monthly activation key.
